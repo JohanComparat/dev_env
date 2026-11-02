@@ -23,3 +23,8 @@ pyfnntw
 
 # Mangle polygon masks (C).
 pymangle
+
+# EuclidEmulator2, the N-body P(k) emulator over w0waCDM + sum m_nu
+# (erc-cog-prop N4: the halo-model error in the transition region).  Cython
+# against the env's gsl; the sdist builds with --no-build-isolation only.
+euclidemu2==1.4.3
