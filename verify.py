@@ -184,7 +184,7 @@ IMPORTS_DEV = [
     "numpyro", "equinox", "numba", "getdist", "pixell", "emcee", "ultranest",
     "dustmaps", "extinction", "glass", "sklearn", "colossus", "cobaya",
     "cosmopower_jax", "jaxace", "CEmulator", "aemulusnu_hmf",
-    "diffmah", "diffstar", "diffstarpop", "dsps",
+    "diffmah", "diffstar", "diffstar.diffstarpop", "dsps",
 ]
 # own packages: skipped (not failed) when the repo is not cloned on this machine
 OWN = [

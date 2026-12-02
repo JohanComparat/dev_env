@@ -8,11 +8,12 @@ jaxace
 
 # Differentiable galaxy histories (jax; cog-prop-wp2-feasibilty PLAN2, M1/M2):
 # halo assembly (Hearin et al. 2021), star-formation history (Alarcon et al.
-# 2023), its population model (Alarcon et al. 2026), and SPS (Hearin et al.
-# 2023; needs an SSP data file, not shipped).  dsps moved here from dev-full.
+# 2023) with its population model DiffstarPop (Alarcon et al. 2026) inside it as
+# diffstar.diffstarpop (the PyPI diffstarpop 0.0.2 imports a module diffstar 1.x
+# removed), and SPS (Hearin et al. 2023; needs an SSP data file, not shipped).
+# dsps moved here from dev-full.
 diffmah==0.7.3
 diffstar==1.0.3
-diffstarpop==0.0.2
 dsps==0.4.8
 
 # git-only
