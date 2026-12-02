@@ -184,6 +184,7 @@ IMPORTS_DEV = [
     "numpyro", "equinox", "numba", "getdist", "pixell", "emcee", "ultranest",
     "dustmaps", "extinction", "glass", "sklearn", "colossus", "cobaya",
     "cosmopower_jax", "jaxace", "CEmulator", "aemulusnu_hmf",
+    "diffmah", "diffstar", "diffstarpop", "dsps",
 ]
 # own packages: skipped (not failed) when the repo is not cloned on this machine
 OWN = [
@@ -193,7 +194,7 @@ OWN = [
 IMPORTS_FULL = [
     "yt", "pyxsim", "soxs", "hdf5plugin", "diffrax", "dust_extinction",
     "astroquery", "specutils", "photutils", "halomod", "pyhalomodel",
-    "jax_cosmo", "ppxf", "pyneb", "eazy", "discoeb",
+    "jax_cosmo", "ppxf", "pyneb", "eazy", "discoeb", "galsbi",
     "pyhalomodel",  # installed --no-deps despite its numpy<2 pin
 ]
 CHECKS_DEV = [
