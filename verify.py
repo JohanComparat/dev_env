@@ -203,8 +203,9 @@ CHECKS_DEV = [
 ]
 CHECKS_FULL = [pyccl_sigma8, pymaster_field, galsim_draw, torch_tensor]
 # jaxgpu: fails when jax does not see the GPU
-IMPORTS_GPU = ["numpy", "scipy", "optax"]
-OWN_GPU = ["emu_pk"]
+IMPORTS_GPU = ["numpy", "scipy", "optax", "h5py", "yaml", "astropy",
+               "matplotlib", "emcee", "blackjax"]
+OWN_GPU = ["emu_pk", "emu_hmf", "ggah_mod", "ggah_cal", "ggah_sens_study"]
 CHECKS_GPU = [jax_gpu, optax_adam, camb_pinned, classy_compute]
 
 

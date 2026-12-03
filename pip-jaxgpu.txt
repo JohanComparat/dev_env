@@ -13,6 +13,17 @@ scipy
 # much to validate against.  Keep this pin while that training set is in use.
 camb==1.6.6           # py3-none manylinux wheel (Fortran library inside)
 
+# ggah_sens_study on the GPU (own-packages-jaxgpu.txt): ggah_cal's imports
+# (h5py, pyyaml, astropy), the study's figures, and the samplers of its
+# beyond-Fisher phase (blackjax for vmapped NUTS, emcee).  All pure pip; none
+# of them pins jax, so jax[cuda13] above is what they run on.
+h5py
+pyyaml
+astropy
+matplotlib
+emcee
+blackjax
+
 # GPU / OpenGL stress test of the laptop (laptop_stress_test.py)
 psutil
 PyOpenGL

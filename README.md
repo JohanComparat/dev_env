@@ -7,7 +7,7 @@ project in `~/software` (not `~/software/previous/`).
 |------------|----------------------------------------------------------------------|
 | `dev`      | Python 3.12, CPU jax, all compiled deps, all own packages editable    |
 | `dev-full` | `dev` + pyccl, NaMaster, galsim, yt/pyxsim, pytorch-cpu, notebook extras |
-| `jaxgpu`   | Python 3.14, GPU jax (pip `jax[cuda13]`), optax, camb 1.6.6 + classy 3.3.4, emu_pk editable — GPU training, emu_pk 2.1 validation |
+| `jaxgpu`   | Python 3.14, GPU jax (pip `jax[cuda13]`), optax, camb 1.6.6 + classy 3.3.4, emu_pk, emu_hmf, ggah_mod, ggah_cal, ggah_sens_study editable — GPU training, emu_pk 2.1 validation, ggah_sens_study on the GPU |
 
 Conda is a Miniforge install at `~/software/miniforge3` (conda-forge only);
 override with `CONDA_ROOT=/path/to/miniforge3 ./create.sh ...`.
