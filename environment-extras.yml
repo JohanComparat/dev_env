@@ -52,3 +52,14 @@ dependencies:
   - ninja
   - numexpr            # Abacus python driver
   - python-blosc       # abacusutils needs blosc: from conda, or pip replaces conda's
+
+  # local LLM server (~/software/install_llama): llama.cpp CUDA build needs
+  # cuBLAS; hf CLI downloads the GGUF models.
+  - libcublas-dev
+  - cuda-nvml-dev      # nvml.h, included by ggml-cuda (library loaded at run time)
+  - huggingface_hub
+  # MCP tool server for the local LLM (install_llama/tools): PDF, web, image
+  - mcp
+  - pypdf
+  - trafilatura
+  - ddgs               # web_search tool (DuckDuckGo, no API key)

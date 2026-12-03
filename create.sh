@@ -13,7 +13,8 @@ set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SOFTWARE="$(dirname "$HERE")"
 CONDA_ROOT="${CONDA_ROOT:-$SOFTWARE/miniforge3}"
-MAMBA="$CONDA_ROOT/bin/mamba"
+MAMBA="${MAMBA:-$CONDA_ROOT/bin/mamba}"   # MAMBA=.../conda where mamba fails
+[[ -x "$MAMBA" ]] || MAMBA="$CONDA_ROOT/bin/conda"   # a cluster install without mamba
 
 usage() { sed -n '2,10p' "$0" | sed 's/^# \{0,1\}//'; exit 1; }
 
