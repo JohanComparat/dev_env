@@ -16,3 +16,4 @@ sys_mapping_benchmark
 sys_mapping_euclid
 ggah_mod_benchmark
 make-sample-ls11
+prod_dmo_nbody

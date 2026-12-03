@@ -40,6 +40,8 @@ dependencies:
   # fftw and hdf5 stay serial: openmpi below must not pull their mpi builds.
   - fftw=*=nompi*
   - cfitsio
+  # chealpix: GADGET-4 LIGHTCONE_MASSMAPS links -lchealpix -lcfitsio (prod_dmo_nbody)
+  - chealpix
   - hdf5=*=nompi*
 
   # --- MPI: GADGET-4 (cog-prop-wp1-feasibilty), built in ~/software/nbody_codes

@@ -1,14 +1,37 @@
 aemulusnu_hmf @ git+https://github.com/DelonShen/aemulusnu_hmf@8de0385483144e9da4a7ca5587ce9d49a574a9ff
 AletheiaCosmo==1.1.0
 camb==1.6.6
-CEmulator @ git+https://github.com/czymh/csstemu@480aa9f5ed22de1b94c845ad6baf922922e82b8d
+CEmulator @ git+https://github.com/czymh/csstemu@6201d79b39ccfdd0b2c1541fbc46a7f66eb26893
 cobaya==3.6.2
 colossus==1.4.0
 cosmopower_jax==0.5.8
+decorator==5.3.2
+diffmah==0.7.3
+diffstar==1.0.3
 dill==0.4.1
+dsps==0.4.8
 fetch-artifacts==0.1.0
+gcsfs==2026.10.1
+google-api-core==2.44.0
+google-auth-oauthlib==1.5.0
+google-auth==2.63.1
+google-cloud-core==2.8.0
+google-cloud-storage-control==1.17.0
+google-cloud-storage==3.17.2
+google-crc32c==1.9.0
+google-resumable-media==2.11.0
+googleapis-common-protos==1.76.0
+grpc-google-iam-v1==0.14.6
+grpcio-status==1.86.0
+grpcio==1.86.0
 jaxace==0.7.0
-portalocker==4.4.1
+oauthlib==4.0.1
+opentelemetry-api==1.45.3
+portalocker==4.4.2
+proto-plus==1.29.0
 Py-BOBYQA==1.5.0
+pyasn1==0.6.5
+pyasn1_modules==0.4.2
+requests-oauthlib==2.0.0
 tomlkit==0.12.5
 wurlitzer==3.1.1
