@@ -63,3 +63,10 @@ dependencies:
   - pypdf
   - trafilatura
   - ddgs               # web_search tool (DuckDuckGo, no API key)
+
+  # pins that pip packages of pip-extras.txt need; without them pip replaces
+  # the conda build (create.sh refuses that)
+  - cython<3.3          # sympy2c: Cython<3.3
+  - astroid<=4.4        # pylint 4.1: astroid<=4.4
+  - mpmath=1.3          # PyCosmo: mpmath==1.3
+  - python-flatbuffers>=25.9.23   # tensorflow 2.22 (galsbi -> ufig)
