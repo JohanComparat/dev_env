@@ -59,14 +59,16 @@ dependencies:
   - cuda-nvml-dev      # nvml.h, included by ggml-cuda (library loaded at run time)
   - huggingface_hub
   # MCP tool server for the local LLM (install_llama/tools): PDF, web, image
-  - mcp
+  - mcp=2.2.0          # lean-lsp-mcp 0.33: mcp[cli]==2.2.0
+  - httpx<0.29          # openjarvis -> python-telegram-bot: httpx<0.29
   - pypdf
   - trafilatura
   - ddgs               # web_search tool (DuckDuckGo, no API key)
+  - ripgrep            # lean-lsp-mcp lean_local_search (rg)
 
   # pins that pip packages of pip-extras.txt need; without them pip replaces
   # the conda build (create.sh refuses that)
   - cython<3.3          # sympy2c: Cython<3.3
-  - astroid<=4.4        # pylint 4.1: astroid<=4.4
+  - astroid>=4.4.2,<=4.5   # pylint 4.2: astroid>=4.4.2,<=4.5
   - mpmath=1.3          # PyCosmo: mpmath==1.3
   - python-flatbuffers>=25.9.23   # tensorflow 2.22 (galsbi -> ufig)

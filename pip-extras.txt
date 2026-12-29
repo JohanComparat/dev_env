@@ -49,3 +49,10 @@ galsbi==0.3.0
 # samples the COSMOS2020 population model (tool_lightcone phot_sps, optional).
 # Pulls speculator and torch (the cpu pytorch of environment-extras.yml).
 pop-cosmos @ git+https://github.com/Cosmo-Pop/pop-cosmos.git@b419f21b045b4fc93a76b74df73e25df0847db12
+
+# OpenJarvis (install_llama): local agent front end (CLI `jarvis`, chat server)
+# over the llama-server models; [server] adds the FastAPI server of the chat app.
+# Needs pyarrow>=26.0.1 (environment-dev.yml leaves pyarrow unpinned).
+openjarvis[server]==1.0.4
+# Lean 4 language-server tools over MCP, for Leanstral (needs elan's Lean).
+lean-lsp-mcp==0.33.0
