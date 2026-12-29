@@ -44,3 +44,8 @@ table-logger @ git+https://github.com/AleksTk/table-logger.git   # the PyPI 0.3.
 # Tortorelli et al. 2025).  Pulls torch, tensorflow (ufig, edelweiss), catboost,
 # lightgbm, xgboost, pzflow and PyCosmo (sympy2c compiles C at first use).
 galsbi==0.3.0
+
+# pop-cosmos (Alsing et al. 2024; Thorp et al. 2025), git only, pinned commit:
+# samples the COSMOS2020 population model (tool_lightcone phot_sps, optional).
+# Pulls speculator and torch (the cpu pytorch of environment-extras.yml).
+pop-cosmos @ git+https://github.com/Cosmo-Pop/pop-cosmos.git@b419f21b045b4fc93a76b74df73e25df0847db12

@@ -28,3 +28,8 @@ pymangle
 # (erc-cog-prop N4: the halo-model error in the transition region).  Cython
 # against the env's gsl; the sdist builds with --no-build-isolation only.
 euclidemu2==1.4.3
+
+# halotools (tool_lightcone morph layer: intrinsic-alignment models of
+# centrals and satellites).  Cython extensions, no linux wheel: built against
+# the env's numpy.  conda-forge stops at 0.5.
+halotools==0.9.5

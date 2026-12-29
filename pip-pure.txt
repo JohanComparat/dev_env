@@ -16,9 +16,10 @@ diffmah==0.7.3
 diffstar==1.0.3
 dsps==0.4.8
 
-# git-only
-CEmulator @ git+https://github.com/czymh/csstemu
-aemulusnu_hmf @ git+https://github.com/DelonShen/aemulusnu_hmf
+# git-only, pinned to a commit (2026-12-28): csstemu 2e5ccd1 dropped
+# CEmulator.emulator.PkLin.PkcbLin_gp, which ggah_mod's _cemulator_compat imports.
+CEmulator @ git+https://github.com/czymh/csstemu@6201d79b39ccfdd0b2c1541fbc46a7f66eb26893
+aemulusnu_hmf @ git+https://github.com/DelonShen/aemulusnu_hmf@8de0385483144e9da4a7ca5587ce9d49a574a9ff
 
 # camb 1.6.6 in every env (2026-10-06, Johan): the emu_pk 2.1 training truth and
 # the CAMB of every number in the ggah_mod technical paper.  camb 2.0.4 moves
@@ -27,3 +28,17 @@ aemulusnu_hmf @ git+https://github.com/DelonShen/aemulusnu_hmf
 # library inside), and no conda package may depend on camb (see pyccl in
 # pip-extras.txt).
 camb==1.6.6
+
+# tool_lightcone observables layers (2026-12-17): filter curves and AB
+# magnitudes (DECam, BASS/MzLS, WISE, LSST, Euclid, SDSS), and full-sky
+# multi-plane ray tracing on HEALPix shells (Ferlito et al. 2024; pulls ducc0).
+speclite==1.0.0
+dorian-astro==1.0.0
+
+# Baryonic suppression emulators (2026-12-28, ERC CoG I7b): the closure's S(k)
+# against baryonification.  baccoemu (Arico et al. 2021; jax inside, keeps the
+# env's jax) and BCemu (Giri & Schneider 2021).  BCemu 2.1.0 is from
+# 2026-12-16: 2.0.6 until it is a few weeks old.  Both fetch their emulator
+# weights on first use.
+baccoemu==2.3.0
+BCemu==2.0.6
